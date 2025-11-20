@@ -1,0 +1,16 @@
+[
+    {
+        "firstName": "Kimdur",
+        "lastName": "Kimboyev",
+        "phone": 998999999999,
+        "age": 20,
+        "id": 1
+    },
+    {
+        "firstName": "Sanjar",
+        "lastName": "Ermatov",
+        "phone": 998931244367,
+        "age": 21,
+        "id": 2
+    }
+]

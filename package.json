@@ -1,5 +1,26 @@
 {
   "dependencies": {
     "express": "^5.1.0"
-  }
+  },
+  "name": "dars-28-29",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otkirbekusmonaliyev-code/dars-29.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/otkirbekusmonaliyev-code/dars-29/issues"
+  },
+  "homepage": "https://github.com/otkirbekusmonaliyev-code/dars-29#readme"
 }
